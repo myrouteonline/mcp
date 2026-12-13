@@ -108,7 +108,7 @@ Once connected, try asking your AI assistant:
 ## Limits
 
 - Minimum 3 addresses per optimization
-- Free and paid tiers available — see [pricing](https://www.myrouteonline.com/pricing.html)
+- Free and paid tiers available — see [pricing](https://www.myrouteonline.com/pricing)
 
 ## Support
 
@@ -119,4 +119,4 @@ Once connected, try asking your AI assistant:
 ## License
 
 This documentation repository is published under the MIT License — see [LICENSE](LICENSE).
-The MyRouteOnline service itself is governed by the [MyRouteOnline Terms of Service](https://www.myrouteonline.com/terms.html).
+The MyRouteOnline service itself is governed by the [MyRouteOnline Terms of Service](https://www.myrouteonline.com/terms-of-service).
