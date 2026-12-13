@@ -18,7 +18,7 @@ This is a **remote, hosted** Model Context Protocol (MCP) server. There is nothi
 
 | Tool | Description |
 |------|-------------|
-| `getOneTimeCode` | Request a one-time authentication code via email |
+| `getOneTimeCode` | Request a one-time authentication code via email (only on `/ws_api_ai/mcp`, for agents that cannot open a sign-in page) |
 | `startOptimization` | Start route optimization for 3+ addresses; returns a job token |
 | `checkOptimization` | Check job status and retrieve the optimized route, travel times, distances, and navigation links |
 | `emailResults` | Email the optimized route (with navigation links) to a recipient |
@@ -27,9 +27,10 @@ This is a **remote, hosted** Model Context Protocol (MCP) server. There is nothi
 
 | Purpose | URL |
 |---------|-----|
-| MCP endpoint (HTTP transport) | `https://planner.myrouteonline.com/ws_api_ai/mcp` |
+| MCP endpoint (HTTP transport) | `https://planner.myrouteonline.com/ws_api_ai/mcp/oauth` |
+| MCP endpoint for agents that cannot open a sign-in page (uses `getOneTimeCode`) | `https://planner.myrouteonline.com/ws_api_ai/mcp` |
 | Discovery manifest | `https://www.myrouteonline.com/.well-known/mcp.json` |
-| OAuth metadata | `https://planner.myrouteonline.com/ws_api_ai/.well-known/oauth-authorization-server` |
+| OAuth metadata | `https://planner.myrouteonline.com/ws_api_ai/oauth2/.well-known/oauth-authorization-server` |
 
 ---
 
@@ -40,10 +41,10 @@ This is a **remote, hosted** Model Context Protocol (MCP) server. There is nothi
 Add a custom connector pointing at:
 
 ```
-https://planner.myrouteonline.com/ws_api_ai/mcp
+https://planner.myrouteonline.com/ws_api_ai/mcp/oauth
 ```
 
-Claude will discover the OAuth metadata automatically and walk you through the sign-in flow on first use.
+For the OAuth client, choose **Automatic registration (DCR)**, and under **Other options** turn on **Sign in when needed**. Claude will walk you through the sign-in flow on first use.
 
 ### Cursor / Windsurf / Other MCP clients with remote-server support
 
@@ -80,9 +81,9 @@ The server uses **OAuth 2.0 with PKCE**. Dynamic client registration is supporte
 
 | OAuth field | Value |
 |-------------|-------|
-| Authorization URL | `https://planner.myrouteonline.com/ws_api_ai/oauth/authorize` |
-| Token URL | `https://planner.myrouteonline.com/ws_api_ai/oauth/token` |
-| Registration URL | `https://planner.myrouteonline.com/ws_api_ai/oauth/register` |
+| Authorization URL | `https://planner.myrouteonline.com/ws_api_ai/oauth2/authorize` |
+| Token URL | `https://planner.myrouteonline.com/ws_api_ai/oauth2/token` |
+| Registration URL | `https://planner.myrouteonline.com/ws_api_ai/oauth2/register` |
 | PKCE | Required |
 
 ---
