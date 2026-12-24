@@ -1,8 +1,8 @@
 {
   "name": "MyRouteOnline MCP Server",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "protocol_version": "2025-06-18",
-  "description": "Multi-stop route optimization, navigation links, and email delivery. Powered by MyRouteOnline.",
+  "description": "Multi-stop route optimization, navigation and delivery-tracking links, and email delivery. Powered by MyRouteOnline.",
   "vendor": {
     "name": "MyRouteOnline",
     "url": "https://www.myrouteonline.com"
@@ -11,7 +11,7 @@
   "documentation": "https://www.myrouteonline.com/features/api-route-planning-optimization/ai-assistant-integration",
   "transport": {
     "type": "http",
-    "endpoint": "https://planner.myrouteonline.com/ws_api_ai/mcp/oauth",
+    "endpoint": "https://planner.myrouteonline.com/ws_api_ai/mcp",
     "methods": [ "POST" ]
   },
   "capabilities": {
@@ -30,15 +30,31 @@
   },
   "tools": [
     {
-      "name": "startOptimization",
+      "name": "route_optimize",
       "description": "Start route optimization with multiple addresses (minimum 3; the first address is the start). Returns a job token."
     },
     {
-      "name": "checkOptimization",
+      "name": "route_getStatus",
       "description": "Check optimization status and retrieve the optimized route with travel times, distances, and navigation links"
     },
     {
-      "name": "emailResults",
+      "name": "route_getNavigationLink",
+      "description": "Get each route's mobile navigation link, which opens the route in the MyRoute driver assistant app on a smartphone"
+    },
+    {
+      "name": "route_getTrackingLink",
+      "description": "Get each route's delivery-tracking page, which tracks the deliveries while the driver is on the road and shows proof of delivery (needs sign-in)"
+    },
+    {
+      "name": "route_getPrintableMap",
+      "description": "Get each route's printable map and directions"
+    },
+    {
+      "name": "route_getWebPlannerLink",
+      "description": "Get the link that opens the route in the MyRouteOnline web planner, for further editing"
+    },
+    {
+      "name": "route_email",
       "description": "Email optimized route results with navigation links to a recipient"
     }
   ],
