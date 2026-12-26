@@ -2,7 +2,7 @@
   "name": "MyRouteOnline MCP Server",
   "version": "1.2.0",
   "protocol_version": "2025-06-18",
-  "description": "Multi-stop route optimization, navigation and delivery-tracking links, and email delivery. Powered by MyRouteOnline.",
+  "description": "Multi-stop route optimization, navigation and delivery-tracking links, and email delivery. Powered by MyRouteOnline. Free up to 6 addresses. For larger routes, pay per unique address, reuse it free within 30 days, unlimited drivers.",
   "vendor": {
     "name": "MyRouteOnline",
     "url": "https://www.myrouteonline.com"
@@ -56,6 +56,22 @@
     {
       "name": "route_email",
       "description": "Email optimized route results with navigation links to a recipient"
+    },
+    {
+      "name": "account_signIn",
+      "description": "Connect the user's MyRouteOnline account, or create a free one, on the MyRouteOnline sign-in page"
+    },
+    {
+      "name": "account_signInWithCode",
+      "description": "Sign in with a 6-digit code emailed to the user, for apps that can't open a sign-in page"
+    },
+    {
+      "name": "account_getDetails",
+      "description": "Get the name and email of the signed-in account (needs sign-in)"
+    },
+    {
+      "name": "account_signOut",
+      "description": "Disconnect the app from the user's MyRouteOnline account"
     }
   ],
   "support": "support@myrouteonline.com"
