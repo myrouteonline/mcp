@@ -38,4 +38,4 @@ Sign-in is needed only for routes of more than 6 addresses and for emailing a ro
 ## Verification
 
 After install, ask the assistant: *"List the MyRouteOnline tools."* It should report:
-the `route_` tools (`route_optimize`, `route_getStatus`, `route_getNavigationLink`, `route_getTrackingLink`, `route_getPrintableMap`, `route_getWebPlannerLink`, `route_email`) and the `account_` tools (`account_signIn`, `account_signOut`, `account_getDetails`, `account_signInWithCode`). For now it may also list the tools' old names (`startOptimization`, ...), which still work.
+the `route_` tools (`route_optimize`, `route_getStatus`, `route_getNavigationLink`, `route_getTrackingLink`, `route_getPrintableMap`, `route_getWebPlannerLink`, `route_email`) and the `account_` tools (`account_signIn`, `account_signOut`, `account_getDetails`, `account_signInWithCode`).
