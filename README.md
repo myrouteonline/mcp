@@ -19,7 +19,6 @@ This is a **remote, hosted** Model Context Protocol (MCP) server. There is nothi
 - 🖨️ **Printable map** and directions
 - ✏️ **Web planner link**: keep editing the route in the browser
 - 🔐 **OAuth 2.0 with PKCE** — no API keys to copy/paste
-- ⚡ **Asynchronous optimization** — start a job, poll for results
 
 ## Pricing
 
@@ -44,9 +43,7 @@ Pay per unique address, with unlimited drivers. There are no per-driver or per-s
 | `account_signIn` | Connect the chat to the user's MyRouteOnline account (the app opens the sign-in page) |
 | `account_signOut` | Sign out: disconnect the chat from the user's account |
 | `account_getDetails` | Get the name and email of the signed-in account |
-| `account_signInWithCode` | Sign in with a one-time code emailed to the user, for agents that cannot open a sign-in page (not on the ChatGPT and Claude plugin links) |
-
-The tools' old names (`startOptimization`, `checkOptimization`, `emailResults`, `getUserDetails`, `signIn`, `signOut`) still work for now, and will be removed in a future update.
+| `account_signInWithCode` | Sign in with a one-time code emailed to the user, for agents that cannot open a sign-in page |
 
 ## Endpoints
 
@@ -83,8 +80,6 @@ claude mcp add --transport http myrouteonline https://planner.myrouteonline.com/
 3. Under **Connection**, enter `https://planner.myrouteonline.com/ws_api_ai/mcp`
 4. For authentication, choose **OAuth**.
 5. Check **I understand and want to continue**, then click **Create as a plugin**.
-
-In a Business workspace, an admin or owner adds it, or gives you permission to.
 
 ### VS Code
 
@@ -164,9 +159,7 @@ Once connected, try asking your AI assistant:
 
 ## Limits
 
-- Minimum 3 addresses per optimization
-- Up to 6 addresses: free, no account needed
-- More than 6 addresses: a MyRouteOnline account and address credits — see [Pricing](#pricing)
+- 3 to 1,000 addresses per optimization
 
 ## Support
 
