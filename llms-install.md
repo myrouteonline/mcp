@@ -33,9 +33,9 @@ For clients that only support `stdio` transport, use `mcp-remote` as a bridge:
 
 ## Authentication
 
-Sign-in is needed only for routes of more than 6 addresses and for emailing a route. The client then opens the MyRouteOnline sign-in page, where new users can also create a free account (no credit card, 20 free address credits). OAuth 2.0 with PKCE is handled automatically by the client. There are **no API keys** to ask the user for.
+Sign-in is needed only for routes of more than 6 addresses and for emailing a route. The client then opens the MyRouteOnline sign-in page, where new users can also create a free account (no credit card, 100 free address credits). OAuth 2.0 with PKCE is handled automatically by the client. There are **no API keys** to ask the user for.
 
 ## Verification
 
 After install, ask the assistant: *"List the MyRouteOnline tools."* It should report:
-the `route_` tools (`route_optimize`, `route_getStatus`, `route_getNavigationLink`, `route_getTrackingLink`, `route_getPrintableMap`, `route_getWebPlannerLink`, `route_email`) and the `account_` tools (`account_signIn`, `account_signOut`, `account_getDetails`, `account_signInWithCode`).
+the `route_` tools (`route_optimize`, `route_getStatus`, `route_getNavigationLink`, `route_getTrackingLink`, `route_getPrintableMap`, `route_getWebPlannerLink`, `route_email`) and the `account_` tools (`account_signIn`, `account_signOut`, `account_getDetails`, `account_signInWithCode`, `account_signUp`).
