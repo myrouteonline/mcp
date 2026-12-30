@@ -97,7 +97,35 @@ Add to `.vscode/mcp.json`:
 }
 ```
 
-### Cursor / Windsurf / Other MCP clients with remote-server support
+### Antigravity
+
+Add to `mcp_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "myrouteonline": {
+      "url": "https://planner.myrouteonline.com/ws_api_ai/mcp"
+    }
+  }
+}
+```
+
+### Cursor
+
+Add to `.cursor/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "myrouteonline": {
+      "url": "https://planner.myrouteonline.com/ws_api_ai/mcp"
+    }
+  }
+}
+```
+
+### Any other MCP clients with remote-server support
 
 ```json
 {
