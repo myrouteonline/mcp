@@ -26,7 +26,7 @@ Pay per unique address, with unlimited drivers. There are no per-driver or per-s
 
 - **Up to 6 addresses:** free, no account needed
 - **More than 6 addresses:** 1 credit per unique address. The same address is free to reuse within 30 days
-- **New accounts:** 20 free address credits, no credit card
+- **New accounts:** 100 free address credits, no credit card
 - **Paid plans:** for example, 50 credits for $19/month, or $24 pay-as-you-go. See [all plans](https://www.myrouteonline.com/pricing)
 
 ## Tools
@@ -44,6 +44,7 @@ Pay per unique address, with unlimited drivers. There are no per-driver or per-s
 | `account_signOut` | Sign out: disconnect the chat from the user's account |
 | `account_getDetails` | Get the name and email of the signed-in account |
 | `account_signInWithCode` | Sign in with a one-time code emailed to the user, for agents that cannot open a sign-in page |
+| `account_signUp` | Create a free account for a new user, for agents that cannot open a sign-in page |
 
 ## Endpoints
 
@@ -127,7 +128,7 @@ Use [`mcp-remote`](https://www.npmjs.com/package/mcp-remote) as a bridge:
 
 ## Authentication
 
-You don't need to sign in to optimize routes of up to 6 addresses. For larger routes, to email a route or to track deliveries, your AI assistant opens the MyRouteOnline sign-in page. If it can't open one, it can sign you in with a 6-digit code we email you (`account_signInWithCode`). New users create a free account on the same page: no credit card, and 20 free address credits.
+You don't need to sign in to optimize routes of up to 6 addresses. For larger routes, to email a route or to track deliveries, your AI assistant opens the MyRouteOnline sign-in page. If it can't open one, it can sign you in with a 6-digit code we email you (`account_signInWithCode`). New users create a free account on the same page: no credit card, and 100 free address credits.
 
 Sign-in uses **OAuth 2.0 with PKCE**. Dynamic client registration is supported, so most MCP clients handle the entire flow automatically.
 
